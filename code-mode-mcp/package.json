@@ -1,5 +1,5 @@
 {
-  "name": "@utcp/code-mode-mcp",
+  "name": "@iflow-mcp/utcp_code-mode-mcp",
   "version": "1.1.0",
   "description": "Model Context Protocol (MCP) server for UTCP Code Mode - Execute TypeScript code with direct tool access",
   "type": "module",
